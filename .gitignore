@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Recordings and local app data
+*.wav
+vocal_trainer_data/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
