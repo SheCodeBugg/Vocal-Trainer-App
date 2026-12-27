@@ -1,12 +1,13 @@
 # Vocal Trainer App
 
-A desktop app for singing practice, built with Python and Tkinter. It is designed to listen through the microphone, show the pitch you're singing, and track your vocal range.
+A desktop app for singing practice, built with Python and Tkinter. It listens through the microphone, shows the note you're singing, and tracks your vocal range.
 
-> **Status: work in progress.** The app doesn't start yet: `ui/main_window.py` imports `core/pitch_detector.py`, which isn't in this repo.
+> **Status: work in progress.** Live pitch detection and range tracking work. The Exercises tab is still a placeholder.
 
 ## What's in the code
 
 - **Audio capture** from the microphone (`core/audio_capture.py`)
+- **Pitch detection** by normalized autocorrelation, from about 70 to 1,100 Hz (`core/pitch_detector.py`)
 - **Note conversion** between frequencies and notes, plus scales and transposing (`core/note_converter.py`)
 - **Voice range analysis**: range, stability, most-used notes (`analysis/voice_range.py`)
 - **Exercises**: scales, arpeggios, fifths, fourths, octaves (`exercises/exercise_manager.py`)
@@ -27,7 +28,6 @@ To check your microphone on its own, run `pip install soundfile`, then `python s
 
 ## To do
 
-- [ ] Add `core/pitch_detector.py`
 - [ ] Connect the exercises to the Exercises tab
 - [ ] Add a screenshot
 
