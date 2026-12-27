@@ -81,7 +81,7 @@ class VocalTrainerApp:
         # Initialize tabs
         self.practice_tab = PracticeTab(self.tab_control, self)
         self.exercises_tab = ExercisesTab(self.tab_control, self)
-        self.analytics_tab = AnalyticsTab(self.tab_control, self)
+        self.analytics_tab = AnalyticsTab(self.tab_control, self.voice_range_analyzer)
         self.settings_tab = SettingsTab(self.tab_control, self)
 
         # Add tabs to notebook
